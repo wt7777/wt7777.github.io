@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Ting Wang — Academic Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<meta name="description" content="Ting Wang — Ph.D. candidate in Industrial Engineering (NWPU). Research on health management and quality control for aerospace equipment.">
+<link rel="canonical" href="https://wt7777.github.io/">
+<style>
+  :root{
+    --bg: #f6f7fb; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e5e7eb;
+    --accent:#2563eb; --accent-ink:#1e40af; --pill-bg:#eef2ff; --shadow:0 8px 30px rgba(0,0,0,.05);
+    --radius-lg:18px; --radius-sm:12px; --grad: linear-gradient(135deg,#e7f0ff,#f7f9ff 60%,#fff);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0b0e14; --card:#0f131b; --ink:#e6edf3; --muted:#9aa4b2; --line:#1f2a37;
+           --accent:#93c5fd; --accent-ink:#bfdbfe; --pill-bg:#172036; --shadow:none; --grad:none; }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:1120px;margin:0 auto;padding:24px}
+  .topbar{position:sticky;top:0;z-index:20;backdrop-filter:saturate(180%) blur(10px);
+    background:rgba(255,255,255,.72);border-bottom:1px solid var(--line)}
+  @media (prefers-color-scheme: dark){ .topbar{background:rgba(15,19,27,.6)} }
+  .topbar-in{max-width:1120px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:16px;justify-content:space-between}
+  .brand{font-weight:800;letter-spacing:.2px}
+  .nav{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);padding:8px 12px;border-radius:10px;background:var(--card);
+    box-shadow: var(--shadow);font-weight:600;color:var(--ink)}
+  .btn:hover{background:#f9fafb}
+  .btn svg{width:16px;height:16px}
+  .hero{margin-top:24px;display:grid;grid-template-columns:340px 1fr;gap:24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:22px;box-shadow:var(--shadow)}
+  .avatar-wrap{aspect-ratio:1/1;border-radius:999px;overflow:hidden;border:1px solid var(--line);background:var(--grad)}
+  .avatar{width:100%;height:100%;object-fit:cover;display:block}
+  .name{font-size:30px;font-weight:800;margin:16px 0 8px;letter-spacing:.2px}
+  .title{color:var(--muted);font-size:14px;margin-bottom:10px}
+  .meta{display:grid;grid-template-columns:1fr;gap:4px;font-size:14px}
+  .meta .k{font-weight:600;margin-right:6px}
+  .pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .pill{background:var(--pill-bg);color:#3730a3;border:1px solid #e0e7ff;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
+  @media (prefers-color-scheme: dark){ .pill{background:#10182a;color:#c7d2fe;border-color:#1e293b} }
+  section{margin-top:42px}
+  .sec-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+  .sec-title{font-size:22px;font-weight:800;letter-spacing:.2px;margin:0}
+  .sec-ctrls{display:flex;gap:10px;align-items:center}
+  .dl{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;border:1px solid transparent;
+      padding:8px 12px;border-radius:10px;font-weight:700;text-decoration:none}
+  .dl:hover{text-decoration:none;background:var(--accent-ink)}
+  .dl svg{width:16px;height:16px}
+  .rule{height:2px;background:var(--line);border-radius:2px;margin-bottom:8px}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .lead{font-size:15px}
+  ul{margin:0;padding-left:18px}
+  li{margin:6px 0}
+  .list-tight li{margin:4px 0}
+  .strong{font-weight:700}
+  .muted{color:var(--muted)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+  .about-box{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:12px}
+  .about-box h4{margin:0 0 6px;font-size:14px}
+  footer{color:var(--muted);text-align:center;margin:40px 0 20px}
+  @media (max-width:960px){ .hero{grid-template-columns:1fr} .sec-ctrls{flex-wrap:wrap} .grid-2{grid-template-columns:1fr} .about-grid{grid-template-columns:1fr} }
+  @media print{ .topbar{display:none} .wrap{padding:0} .card{box-shadow:none} a[href]:after{content:""} section{break-inside:avoid} }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-in">
+    <div class="brand">Ting Wang</div>
+    <nav class="nav">
+      <a href="#about">About</a><a href="#research">Research</a><a href="#pubs">Publications</a>
+      <a href="#projects">Projects</a><a href="#activities">Activities</a>
+      <a href="#exchange">Exchange</a><a href="#skills">Skills</a><a href="#supervisor">Supervisor</a>
+      <button class="btn" onclick="window.print()" title="Print or Save as PDF">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="1.8" d="M6 9V3h12v6"/><path stroke-width="1.8" d="M6 14h12v7H6z"/><path stroke-width="1.8" d="M6 14H5a3 3 0 0 1-3-3v-1a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v1a3 3 0 0 1-3 3h-1"/></svg>
+        Print / PDF
+      </button>
+    </nav>
+  </div>
+</div>
+
+<div class="wrap">
+  <div id="about" class="hero">
+    <div class="card">
+      <div class="avatar-wrap">
+        <img class="avatar" src="/assets/img/wangting.jpg" alt="Ting Wang"/>
+      </div>
+      <div class="name">Ting Wang</div>
+      <div class="title">Ph.D. Candidate in Industrial Engineering</div>
+      <div class="meta">
+        <div><span class="k">Location:</span> Xi’an, China</div>
+        <div><span class="k">Email:</span> <a href="mailto:wt3377@mail.nwpu.edu.cn">wt3377@mail.nwpu.edu.cn</a></div>
+        <div><span class="k">Tel:</span> +86-18812467777</div>
+        <div><span class="k">Birthday:</span> 6 October 1999</div>
+        <div><span class="k">Place of Birth:</span> Xi’an, China</div>
+        <div><span class="k">Languages:</span> Mandarin, English</div>
+      </div>
+      <div class="pills">
+        <span class="pill">Health management</span><span class="pill">Quality control</span><span class="pill">Aerospace</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="sec-head">
+        <h2 class="sec-title">About</h2>
+        <div class="sec-ctrls">
+          <a class="dl" href="/assets/docs/1.Passport.pdf" download title="Download: Passport proof">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="1.8" d="M12 3v12m0 0l-4-4m4 4l4-4"/><path stroke-width="1.8" d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+            Download
+          </a>
+        </div>
+      </div>
+      <div class="rule"></div>
+      <p class="lead">
+        I am a Ph.D. candidate focusing on <strong>health management</strong> and <strong>quality control</strong> of aerospace equipment.
+        My recent work centers on risk identification and intelligent management in aircraft delivery processes,
+        optimization and maintenance of aero-engine assembly, and hybrid knowledge- and data-driven approaches for decision-making in complex systems.
+      </p>
+      <div class="about-grid">
+        <div class="about-box">
+          <h4>Highlights</h4>
+          <ul class="list-tight">
+            <li>2 SCI journal papers (<em>Behavioral Sciences</em>, <em>Sustainability</em>)</li>
+            <li>Oral presentations at IEEE <strong>IEEM</strong> & <strong>CSTE</strong> (Best Oral)</li>
+            <li>NSFC key project on aero-engine optimization & maintenance</li>
+            <li>International exchange: Russia, UAE, Egypt, USA</li>
+          </ul>
+        </div>
+        <div class="about-box">
+          <h4>Current Focus</h4>
+          <ul class="list-tight">
+            <li>Lifecycle management of aerospace equipment</li>
+            <li>Risk identification in aircraft delivery</li>
+            <li>Aero-engine assembly optimization & PHM</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:10px">
+        <span class="strong">Hobbies:</span> literary creation, video making, piano playing, skiing, swimming, traveling.
+      </p>
+    </div>
+  </div>
+
+  <section id="research">
+    <div class="sec-head">
+      <h2 class="sec-title">Research Interests</h2>
+    </div>
+    <div class="rule"></div>
+    <p class="lead"><strong>Main direction:</strong> Lifecycle management of aerospace equipment</p>
+    <ul>
+      <li>Risk identification and intelligent management in aircraft delivery processes</li>
+      <li>Aero-engine assembly optimization and maintenance management</li>
+      <li>Hybrid knowledge-driven and data-driven approaches for complex system decision-making</li>
+    </ul>
+  </section>
+
+  <section id="edu">
+    <div class="sec-head">
+      <h2 class="sec-title">Education Background</h2>
+      <div class="sec-ctrls">
+        <a class="dl" href="/assets/docs/2.Education Background.pdf" download title="Download: Education Background proof">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="1.8" d="M12 3v12m0 0l-4-4m4 4l4-4"/><path stroke-width="1.8" d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+          Download
+        </a>
+      </div>
+    </div>
+    <div class="rule"></div>
+    <ul>
+      <li><span class="strong">04/2025 – Present:</span> Ph.D. candidate in Industrial Engineering, Northwestern Polytechnical University (985), Xi’an, China</li>
+      <li><span class="strong">09/2022 – 04/2025:</span> Master of Engineering in Mechanical Engineering, Northwestern Polytechnical University (985), Xi’an, China</li>
+      <li><span class="strong">09/2018 – 06/2022:</span> Bachelor of Science in Statistics, Nanjing Agricultural University (211), Nanjing, China</li>
+    </ul>
+  </section>
+
+  <section id="pubs">
+    <div class="sec-head">
+      <h2 class="sec-title">Publications</h2>
+      <div class="sec-ctrls">
+        <a class="dl" href="/assets/docs/3.Publications.pdf" download title="Download: Publications proof">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="1.8" d="M12 3v12m0 0l-4-4m4 4l4-4"/><path stroke-width="1.8" d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+          Download
+        </a>
+      </div>
+    </div>
+    <div class="rule"></div>
+    <div class="grid-2">
+      <div>
+        <h3>SCI Journals</h3>
+        <ul class="list-tight">
+          <li><span class="strong">Li, S., <u>Wang, T.</u>, Yin, H., Ding, S., & Cai, Z.</span> (2025). Behavioral Analysis of Postgraduate Education Satisfaction… <em>Behavioral Sciences</em> 15(4): 559. <span class="strong">(SCI, Q2, IF 2.7)</span></li>
+          <li><span class="strong">Wang, K., <u>Wang, T.</u>, Wang, T., & Cai, Z.</span> (2024). Research on Evaluation Methods for Sustainable Enrollment Plan Configurations… <em>Sustainability</em> 16(7): 2998. <span class="strong">(SCI, Q2, IF 3.6)</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Conference Papers</h3>
+        <ul class="list-tight">
+          <li><span class="strong">Wang, K., <u>Wang, T.</u>, Liu, W., & Cai, Z.</span> (2024). University Enrollment Plan Configuration Optimization Model… <em>CSTE (IEEE)</em>. <span class="strong">(EI indexed)</span></li>
+          <li><span class="strong">Cheng, J., Cai, Z., Shen, C., & <u>Wang, T.</u></span> (2024). LASSO-BN for Selection and Optimization of Product Critical Quality Features. <em>IEEM (IEEE)</em>. <span class="strong">(EI indexed)</span></li>
+        </ul>
+        <h3 style="margin-top:12px">Chinese Journals</h3>
+        <ul class="list-tight">
+          <li><span class="strong">Wang, K., <u>Wang, T.</u>, Li, P., & Cai, Z.</span> (2024). Review on Undergraduate Source Quality in Chinese Universities. <em>Educational Examination and Evaluation</em> (1): 54–64.</li>
+          <li><span class="strong">Wang, K., <u>Wang, T.</u>, & Cai, Z.</span> (2023). Review of Enrollment–Education–Employment Linkage Mechanism in Higher Education. <em>Journal of Higher Education</em> 9(34): 17–21+26.</li>
+        </ul>
+      </div>
+    </div>
+    <h3 style="margin-top:14px">In Writing</h3>
+    <ul class="list-tight">
+      <li><span class="strong"><u>Wang, T.</u>, Cheng, J., & Cai, Z.</span> (under preparation). Knowledge-driven and data-driven hybrid framework for intelligent risk management in aircraft delivery processes. Target journal: <em>Reliability Engineering & System Safety</em>.</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <div class="sec-head">
+      <h2 class="sec-title">Research Projects</h2>
+    </div>
+    <div class="rule"></div>
+    <ul>
+      <li><span class="strong">Research on Intelligent Delivery Path of Aerospace Equipment (School–Enterprise Project)</span> — 2025.03–2025.10</li>
+      <li><span class="strong">Data-driven Optimization and Maintenance Mechanism of Aero-engine Assembly Management (NSFC Key Project)</span> — 2024.12–2026.04</li>
+      <li><span class="strong">Optimization of University Enrollment Plan Configuration Based on Big Data (NWPU Key Project)</span> — 2022.09–2023.12</li>
+    </ul>
+  </section>
+
+  <section id="activities">
+    <div class="sec-head">
+      <h2 class="sec-title">Academic & Competition Activities</h2>
+      <div class="sec-ctrls">
+        <a class="dl" href="/assets/docs/4.Academic and Competition Activities.pdf" download title="Download: Academic & Competition Activities proof">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="1.8" d="M12 3v12m0 0l-4-4m4 4l4-4"/><path stroke-width="1.8" d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+          Download
+        </a>
+      </div>
+    </div>
+    <div class="rule"></div>
+    <ul>
+      <li><strong>Oral Presentation</strong>. IEEE IEEM 2024, Bangkok, Thailand.</li>
+      <li><strong>Best Oral Presentation</strong>. CSTE 2024, Xi’an, China.</li>
+      <li><strong>First Prize</strong>, Shaanxi Provincial Industrial Engineering Improvement Competition, 2025</li>
+      <li><strong>National Third Prize</strong>, Huawei Cup Postgraduate Mathematical Contest in Modeling, 2023</li>
+      <li><strong>Second Prize</strong>, National College English Competence Competition, 2023</li>
+      <li><strong>Academic Excellence Scholarship</strong>, Northwestern Polytechnical University, 2023</li>
+    </ul>
+  </section>
+
+  <section id="exchange">
+    <div class="sec-head">
+      <h2 class="sec-title">International Exchange</h2>
+      <div class="sec-ctrls">
+        <a class="dl" href="/assets/docs/5.International Exchange.pdf" download title="Download: International Exchange proof">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="1.8" d="M12 3v12m0 0l-4-4m4 4l4-4"/><path stroke-width="1.8" d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+          Download
+        </a>
+      </div>
+    </div>
+    <div class="rule"></div>
+    <ul>
+      <li><span class="strong">Military Technical College</span>, Egypt, 2025 (short-term visiting program)</li>
+      <li><span class="strong">Khalifa University</span>, UAE, 2024 (winter camp)</li>
+      <li><span class="strong">Saint Petersburg State University</span>, Russia, 2023 (summer school)</li>
+      <li><span class="strong">California State Polytechnic University</span>, USA, 2020 (exchange program)</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head">
+      <h2 class="sec-title">Professional Skills</h2>
+    </div>
+    <div class="rule"></div>
+    <ul>
+      <li><span class="strong">Programming & Data Analysis:</span> Python, R, Matlab, SPSS</li>
+      <li><span class="strong">Machine Learning:</span> RF, SVM, XGBoost, Bayesian Networks, Neural Networks</li>
+      <li><span class="strong">Software Tools:</span> Qt Designer, HTML, Visio, MS Office</li>
+      <li><span class="strong">Languages:</span> English (CET-6: 538; proficient in academic writing, reading, and presentation)</li>
+    </ul>
+  </section>
+
+  <section id="supervisor">
+    <div class="sec-head"><h2 class="sec-title">Supervisor</h2></div>
+    <div class="rule"></div>
+    <p class="lead"><strong>Prof. Zhiqiang Cai</strong>, School of Mechanical Engineering, Northwestern Polytechnical University, Xi’an, China. Email: <a href="mailto:caizhiqiang@nwpu.edu.cn">caizhiqiang@nwpu.edu.cn</a></p>
+  </section>
+
+  <footer>© <span id="y"></span> Ting Wang • Academic profile</footer>
+</div>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

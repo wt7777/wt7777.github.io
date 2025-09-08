@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wt7777.github.io/sitemap.xml
